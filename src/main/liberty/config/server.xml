@@ -18,7 +18,7 @@
       <feature>ssl-1.0</feature>
    </featureManager>
 
-   <variable name="derby.lib" defaultValue="${shared.resource.dir}/DerbyLibs/derby-10.14.2.0.jar" />
+   <variable name="derby.lib" defaultValue="${shared.resource.dir}/DerbyLibs/derby-10.17.1.0.jar" />
 
    <keyStore id="defaultKeyStore" password="yourPassword" />
 

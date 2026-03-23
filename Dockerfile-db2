@@ -1,7 +1,7 @@
 # Create folder db2jars/ and copy db2jcc4.jar and db2jcc_license_cu.jar to it.
 # Set Env below
 
-FROM open-liberty:full
+FROM icr.io/appcafe/open-liberty:full-java25-openj9-ubi-minimal
 
 COPY --chown=1001:0 src/main/liberty/config/server.xml_db2 /config/server.xml
 COPY --chown=1001:0 src/main/liberty/config/bootstrap.properties /config/bootstrap.properties

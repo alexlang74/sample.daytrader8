@@ -1,6 +1,12 @@
 # Daytrader8: Load Testing
 This readme explains how to setup DB2 and load test the Daytrader 8 application with Open Liberty.
 
+## Java version prerequisites
+
+- JDK 25 is required to build this project with Maven.
+- Use an Open Liberty runtime/container image that includes Java 25.
+- Ensure your DB2 JDBC driver jars are compatible with Java 25.
+
 ## Prerequisites
 
 1. Open Liberty Machine (Server with Open Liberty unzipped at <OPENLIBERTY_HOME>, and a default profile created)
