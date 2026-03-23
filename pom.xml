@@ -43,11 +43,30 @@
          <version>${version.derby}</version>
          <scope>test</scope>
       </dependency>
+      <!-- JUnit 5 -->
+      <dependency>
+         <groupId>org.junit.jupiter</groupId>
+         <artifactId>junit-jupiter</artifactId>
+         <version>5.10.1</version>
+         <scope>test</scope>
+      </dependency>
+      <!-- JSON-P reference implementation needed for MarketSummaryDataBean.toJSON() in tests -->
+      <dependency>
+         <groupId>org.glassfish</groupId>
+         <artifactId>javax.json</artifactId>
+         <version>1.1.4</version>
+         <scope>test</scope>
+      </dependency>
    </dependencies>
    <build>
       <finalName>${project.artifactId}</finalName>
       <!-- Enable liberty-maven plugin -->
       <plugins>
+         <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-surefire-plugin</artifactId>
+            <version>3.1.2</version>
+         </plugin>
          <plugin>
             <groupId>io.openliberty.tools</groupId>
             <artifactId>liberty-maven-plugin</artifactId>
