@@ -4,7 +4,7 @@ This sample contains the DayTrader 8 benchmark, which is an application built ar
 
 DayTrader is an end-to-end benchmark and performance sample application. It provides a real world Java EE workload. DayTrader's new design spans Java EE 8.
 
-This sample can be installed onto Liberty runtime versions 18.0.0.2 and later. A prebuilt derby database is provided in resources/data
+This sample requires Java 25 and a Java 25-capable Open Liberty runtime image. A prebuilt derby database is provided in resources/data.
 
 
 To run this sample, first [download](https://github.com/OpenLiberty/sample.daytrader8/archive/master.zip) or clone this repo - to clone:
@@ -17,7 +17,12 @@ From inside the sample.daytrader8 directory, build and start the application in 
 mvn clean package liberty:run
 ```
 
-The server will listen on port 9080 by default.  You can change the port (for example, to port 9081) by adding `mvn clean package liberty:run -DtestServerHttpPort=9081` to the end of the Maven command.
+The server will listen on port 9080 by default. You can change the port (for example, to port 9081) by adding `mvn clean package liberty:run -DtestServerHttpPort=9081` to the end of the Maven command.
+
+### Prerequisites
+
+- Java Development Kit (JDK) 25
+- Apache Maven 3.8.6 or newer
 
 Once the server is started, you should be able to access the application at:
 http://localhost:9080/daytrader
