@@ -1,0 +1,19 @@
+{
+  "name": "DayTrader8 (Open Liberty)",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "install": "mvn -B clean package liberty:create liberty:install-feature",
+  "terminals": [
+    {
+      "name": "liberty",
+      "command": "mvn -B liberty:run"
+    }
+  ],
+  "ports": [
+    { "name": "http", "port": 9080 },
+    { "name": "https", "port": 9443 }
+  ]
+}
